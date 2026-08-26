@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.venv/
+venv/
+
+# Build outputs
+build/
+dist/
+release/
+vendor/
+*.spec
+
+# Bundled browser (downloaded via scripts/setup-browser.py, never committed)
+browser/
+
+# User data — NEVER commit sessions, logs or local config
+config/
+logs/
+sessions/
+browser-data/
+*.log
+
+# Secrets / local-only files
+.env
+*.db
+*.sqlite
+secrets*
+credentials*
+
+# Archives
+*.zip
+
+# OS junk
+Thumbs.db
+.DS_Store
